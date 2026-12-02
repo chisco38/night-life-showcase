@@ -14,14 +14,23 @@
   <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-5-3178C6?logo=typescript&logoColor=white">
   <img alt="TanStack Start" src="https://img.shields.io/badge/TanStack_Start-SSR-FF4154">
   <img alt="Supabase" src="https://img.shields.io/badge/Supabase-Postgres_&_Auth-3FCF8E?logo=supabase&logoColor=white">
-  <img alt="Capacitor" src="https://img.shields.io/badge/Capacitor-iOS_&_Android-119EFF?logo=capacitor&logoColor=white">
+  <img alt="Capacitor" src="https://img.shields.io/badge/Capacitor-Mobile-119EFF?logo=capacitor&logoColor=white">
 </p>
 
 ---
 
 ## 🌙 The experience
 
-Night Life brings venue discovery, event listings, map browsing, recommendations, and social planning into one mobile-first product. It helps users decide where to go, see what is happening, and coordinate plans with friends. City guides currently cover Madrid, Granada, Seville, Córdoba, Ibiza, Almería, and the Canary Islands.
+Night Life is an independent product I built to make choosing and planning a night out simpler. It brings venue discovery, event listings, map browsing, recommendations, and social planning into one mobile-first experience. City guides currently cover Madrid, Granada, Seville, Córdoba, Ibiza, Almería, and the Canary Islands.
+
+## ⚙️ Product & operations
+
+The project connects the user experience with the work needed to keep it useful:
+
+- **Decision support:** ranked venue recommendations use practical preferences such as music, area, budget, age, and dress code, with an explanation of why a venue matches.
+- **Information quality:** protected admin workflows support venue updates and event imports, with review steps, editing, duplicate checks, and approval of ticket links.
+- **Coordination:** groups, chat, votes, friends’ plans, and shared itineraries help people move from discovering options to making a plan.
+- **Clear hand-off:** ticket links go to approved external providers; ticket purchases are completed by those providers, not processed in Night Life.
 
 ## ✨ Features
 
@@ -70,7 +79,7 @@ Night Life brings venue discovery, event listings, map browsing, recommendations
 | Styling | Tailwind CSS |
 | Data and authentication | Supabase, PostgreSQL and Drizzle ORM |
 | Maps | Google Maps JavaScript API and MarkerClusterer |
-| Mobile apps | Capacitor for iOS and Android |
+| Mobile apps | Capacitor (iOS available; Android coming soon) |
 | Quality | Vitest, Testing Library, ESLint and Prettier |
 
 ## 🔗 Try Night Life
