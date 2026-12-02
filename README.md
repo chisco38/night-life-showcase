@@ -1,2 +1,86 @@
-# night-life-showcase
-Portfolio overview of Night Life, a nightlife discovery app for clubs, events and social planning.
+<div align="center">
+  <h1>🌙 Night Life</h1>
+  <p><strong>Find your night. Plan it together.</strong></p>
+  <p>A nightlife discovery app for finding the right venue, discovering events, and planning nights out with friends.</p>
+  <p>
+    <a href="https://mynightlife.app"><img src="https://img.shields.io/badge/Explore_the_web-mynightlife.app-17131F?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Open the Night Life web app"></a>
+    <a href="https://apps.apple.com/es/app/id6836821434"><img src="https://img.shields.io/badge/Download_on_the-App_Store-17131F?style=for-the-badge&logo=apple&logoColor=white" alt="Download on the App Store"></a>
+    <a href="https://play.google.com/store/apps/details?id=app.mynightlife"><img src="https://img.shields.io/badge/Get_it_on-Google_Play-17131F?style=for-the-badge&logo=googleplay&logoColor=white" alt="Get it on Google Play"></a>
+  </p>
+</div>
+
+<p align="center">
+  <img alt="React" src="https://img.shields.io/badge/React-19-61DAFB?logo=react&logoColor=20232A">
+  <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-5-3178C6?logo=typescript&logoColor=white">
+  <img alt="TanStack Start" src="https://img.shields.io/badge/TanStack_Start-SSR-FF4154">
+  <img alt="Supabase" src="https://img.shields.io/badge/Supabase-Postgres_&_Auth-3FCF8E?logo=supabase&logoColor=white">
+  <img alt="Capacitor" src="https://img.shields.io/badge/Capacitor-iOS_&_Android-119EFF?logo=capacitor&logoColor=white">
+</p>
+
+---
+
+## The experience
+
+Night Life brings venue discovery, event listings, map browsing, recommendations, and social planning into one mobile-first product. It helps users decide where to go, see what is happening, and coordinate plans with friends.
+
+## Features
+
+### Discover venues and get recommendations
+- Browse venues and search by name.
+- Filter by music, day, area, drink budget, and other available preferences.
+- See ranked recommendations with an explanation of how each venue matches.
+- Switch between list and map views while keeping the same search and filters.
+- Save favourite venues and remember preferences such as music, area, and budget.
+
+### Explore the map
+- Browse venues on an interactive Google Map with clustered markers.
+- Choose whether to use your location and sort venues by distance.
+- Open venue details directly from a map marker.
+
+### Find events and ticket information
+- Browse upcoming events by date and venue.
+- View event and venue details, schedules, and available ticket links.
+- Follow ticket links when they are available and approved.
+- Share event details and plans with friends.
+
+### Plan nights out together
+- Sign in with email or supported Google and Apple options.
+- Create groups, invite friends, and coordinate plans in one place.
+- Use group chat and votes such as “I’m going” and “Interested” to decide together.
+- Share plans by link and keep venues and events organised in one itinerary.
+- Report or block unwanted group content.
+
+### Manage venue and event information
+- Protected admin workflows support venue catalogue updates and event management.
+- Review and edit imported events before publication, with duplicate checks.
+- Show ticket links only when they have been approved.
+
+### Use it your way
+- Choose Spanish, English, French, Italian, or German.
+- Use the responsive web app or the iOS and Android apps.
+- Find the privacy, cookie, contact, and terms pages in the product.
+
+## Technology
+
+| Area | Technologies |
+| --- | --- |
+| Web app | React 19, TypeScript, TanStack Start and TanStack Router |
+| Styling | Tailwind CSS |
+| Data and authentication | Supabase, PostgreSQL and Drizzle ORM |
+| Maps | Google Maps JavaScript API and MarkerClusterer |
+| Mobile apps | Capacitor for iOS and Android |
+| Quality | Vitest, Testing Library, ESLint and Prettier |
+
+## Try Night Life
+
+- **Web:** [mynightlife.app](https://mynightlife.app)
+- **iOS:** [Download on the App Store](https://apps.apple.com/es/app/id6836821434)
+- **Android:** [Get it on Google Play](https://play.google.com/store/apps/details?id=app.mynightlife)
+
+## About this repository
+
+This public repository contains the project overview and product links. The application source code is kept in a separate private repository.
+
+---
+
+<p align="center"><sub>Built with a focus on useful recommendations, clear information, and better nights out.</sub></p>
