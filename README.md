@@ -5,7 +5,7 @@
   <p>
     <a href="https://mynightlife.app"><img src="https://img.shields.io/badge/Explore_the_web-mynightlife.app-17131F?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Open the Night Life web app"></a>
     <a href="https://apps.apple.com/es/app/id6836821434"><img src="https://img.shields.io/badge/Download_on_the-App_Store-17131F?style=for-the-badge&logo=apple&logoColor=white" alt="Download on the App Store"></a>
-    <a href="https://play.google.com/store/apps/details?id=app.mynightlife"><img src="https://img.shields.io/badge/Get_it_on-Google_Play-17131F?style=for-the-badge&logo=googleplay&logoColor=white" alt="Get it on Google Play"></a>
+    <img alt="Android coming soon" src="https://img.shields.io/badge/Android-Coming_soon-17131F?style=for-the-badge&logo=android&logoColor=white">
   </p>
 </div>
 
@@ -57,7 +57,7 @@ Night Life brings venue discovery, event listings, map browsing, recommendations
 
 ### Use it your way
 - Choose Spanish, English, French, Italian, or German.
-- Use the responsive web app or the iOS and Android apps.
+- Use the responsive web app and iOS app; Android is coming soon.
 - Find the privacy, cookie, contact, and terms pages in the product.
 
 ## Technology
@@ -75,7 +75,7 @@ Night Life brings venue discovery, event listings, map browsing, recommendations
 
 - **Web:** [mynightlife.app](https://mynightlife.app)
 - **iOS:** [Download on the App Store](https://apps.apple.com/es/app/id6836821434)
-- **Android:** [Get it on Google Play](https://play.google.com/store/apps/details?id=app.mynightlife)
+- **Android:** Coming soon.
 
 ## About this repository
 
