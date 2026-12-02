@@ -19,48 +19,50 @@
 
 ---
 
-## The experience
+## 🌙 The experience
 
-Night Life brings venue discovery, event listings, map browsing, recommendations, and social planning into one mobile-first product. It helps users decide where to go, see what is happening, and coordinate plans with friends.
+Night Life brings venue discovery, event listings, map browsing, recommendations, and social planning into one mobile-first product. It helps users decide where to go, see what is happening, and coordinate plans with friends. City guides currently cover Madrid, Granada, Seville, Córdoba, Ibiza, Almería, and the Canary Islands.
 
-## Features
+## ✨ Features
 
-### Discover venues and get recommendations
+### 🔎 Discover venues and get recommendations
 - Browse venues and search by name.
-- Filter by music, day, area, drink budget, and other available preferences.
+- Filter by music, day, area, drink budget, closing time, age, dress code, and other available preferences.
 - See ranked recommendations with an explanation of how each venue matches.
 - Switch between list and map views while keeping the same search and filters.
 - Save favourite venues and remember preferences such as music, area, and budget.
+- View venue profiles with addresses, music, opening hours, closing times, entry information, and available drink prices.
 
-### Explore the map
+### 🗺️ Explore the map
 - Browse venues on an interactive Google Map with clustered markers.
 - Choose whether to use your location and sort venues by distance.
 - Open venue details directly from a map marker.
 
-### Find events and ticket information
+### 🎟️ Find events and ticket information
 - Browse upcoming events by date and venue.
 - View event and venue details, schedules, and available ticket links.
 - Follow ticket links when they are available and approved.
 - Share event details and plans with friends.
 
-### Plan nights out together
+### 👥 Plan nights out together
 - Sign in with email or supported Google and Apple options.
 - Create groups, invite friends, and coordinate plans in one place.
+- When signed in, see which friends are going out tonight, where they are heading, and your ticket for the night.
 - Use group chat and votes such as “I’m going” and “Interested” to decide together.
 - Share plans by link and keep venues and events organised in one itinerary.
 - Report or block unwanted group content.
 
-### Manage venue and event information
+### 🛠️ Manage venue and event information
 - Protected admin workflows support venue catalogue updates and event management.
 - Review and edit imported events before publication, with duplicate checks.
 - Show ticket links only when they have been approved.
 
-### Use it your way
+### 🌍 Use it your way
 - Choose Spanish, English, French, Italian, or German.
 - Use the responsive web app and iOS app; Android is coming soon.
 - Find the privacy, cookie, contact, and terms pages in the product.
 
-## Technology
+## 🧰 Technology
 
 | Area | Technologies |
 | --- | --- |
@@ -71,13 +73,13 @@ Night Life brings venue discovery, event listings, map browsing, recommendations
 | Mobile apps | Capacitor for iOS and Android |
 | Quality | Vitest, Testing Library, ESLint and Prettier |
 
-## Try Night Life
+## 🔗 Try Night Life
 
 - **Web:** [mynightlife.app](https://mynightlife.app)
 - **iOS:** [Download on the App Store](https://apps.apple.com/es/app/id6836821434)
 - **Android:** Coming soon.
 
-## About this repository
+## 🔒 About this repository
 
 This public repository contains the project overview and product links. The application source code is kept in a separate private repository.
 
