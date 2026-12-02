@@ -1,5 +1,5 @@
 <div align="center">
-  <h1>🌙 Night Life</h1>
+  <h1><img src="https://mynightlife.app/logo-64.webp" alt="" width="42" height="42" align="center"> Night Life</h1>
   <p><strong>Find your night. Plan it together.</strong></p>
   <p>A nightlife discovery app for finding the right venue, discovering events, and planning nights out with friends.</p>
   <p>
